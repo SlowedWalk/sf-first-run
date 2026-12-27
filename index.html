@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Markdown editor</title>
+    <style>
+      body {
+        margin: 24px;
+        font:
+          16px "DejaVu Sans",
+          sans-serif;
+      }
+      [role="tab"] {
+        padding: 8px 14px;
+        border: 1px solid #888;
+        background: #eee;
+        font: inherit;
+      }
+      [aria-selected="true"] {
+        background: #fff;
+        font-weight: bold;
+      }
+      textarea {
+        display: block;
+        box-sizing: border-box;
+        width: 100%;
+        height: 180px;
+        margin-top: 12px;
+        padding: 12px;
+        font:
+          16px "DejaVu Sans Mono",
+          monospace;
+      }
+      :focus {
+        outline: 4px solid #1a5fb4;
+      }
+    </style>
+  </head>
+  <body>
+    <div role="tablist" aria-label="Documents"></div>
+    <textarea aria-label="Document" spellcheck="false"></textarea>
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>
