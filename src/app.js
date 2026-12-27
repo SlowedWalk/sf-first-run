@@ -19,9 +19,9 @@ function show(index) {
 }
 
 function newFile() {
-  documents[current] = { name: "Untitled 1", text: "" };
-  show(current);
-  tabs.children[current].focus();
+  documents.push({ name: "Untitled " + (documents.length + 1), text: "" });
+  show(documents.length - 1);
+  editor.focus();
 }
 
 editor.addEventListener("input", () => {
